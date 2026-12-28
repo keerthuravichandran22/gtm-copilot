@@ -1,0 +1,30 @@
+{
+  "retrieval": [
+    {"question": "How much is Lumora Flow per seat?", "section": "Pricing"},
+    {"question": "What is the smallest order we accept?", "section": "Pricing"},
+    {"question": "Who has to sign off on 18 percent off?", "section": "Discount policy"},
+    {"question": "Is there anything extra for a multi-year contract?", "section": "Discount policy"},
+    {"question": "Which kind of company should we target?", "section": "Ideal customer"},
+    {"question": "Who tends to churn in the first year?", "section": "Ideal customer"},
+    {"question": "When does a deal go back to marketing?", "section": "Qualification"},
+    {"question": "Does the decision maker need to be on a call?", "section": "Qualification"},
+    {"question": "What is Brightdash missing?", "section": "Competitor: Brightdash"},
+    {"question": "The prospect says an open source tool is free. What now?", "section": "Competitor: Opentally"},
+    {"question": "Where are the servers located?", "section": "Security and hosting"},
+    {"question": "Do we support SSO?", "section": "Security and hosting"},
+    {"question": "What happens in week two after signing?", "section": "Onboarding"},
+    {"question": "How early do we start talking about contract extension?", "section": "Renewals"},
+    {"question": "Usage dropped to 20 percent. Who calls the customer?", "section": "Renewals"},
+    {"question": "The buyer thinks it costs too much. What should I say?", "section": "Objection: too expensive"}
+  ],
+  "end_to_end": [
+    {"question": "Who approves a 15 percent discount?", "contains": ["regional manager"], "agent": "knowledge"},
+    {"question": "How long does onboarding take?", "contains": ["four|4"], "agent": "knowledge"},
+    {"question": "Where is customer data hosted?", "contains": ["paris", "frankfurt"], "agent": "knowledge"},
+    {"question": "How many deals did we win in total?", "kpi": "won_deals", "agent": "kpi_analyst"},
+    {"question": "What is our overall win rate?", "kpi": "win_rate", "agent": "kpi_analyst"},
+    {"question": "What is our total revenue from won deals?", "kpi": "revenue", "agent": "kpi_analyst"},
+    {"question": "What is the win rate for Enterprise deals?", "kpi": "enterprise_win_rate", "agent": "kpi_analyst"},
+    {"question": "What is the average discount on won deals?", "kpi": "avg_discount_won", "agent": "kpi_analyst"}
+  ]
+}
